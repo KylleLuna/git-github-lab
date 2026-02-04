@@ -1,0 +1,1 @@
+print("Greetings! Welcome to Python!")

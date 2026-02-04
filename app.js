@@ -1,0 +1,1 @@
+console.log("Greetings! Welcome to JavaScript!");

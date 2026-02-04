@@ -1,0 +1,33 @@
+body {
+
+    background-color: #E3D4BF;
+    text-align: center;
+    margin: 0;
+
+}
+
+#title, #message{
+
+    margin: 0;
+    padding: 0;
+
+}
+
+.content {
+
+    margin-top: 25%;
+    margin-bottom: 25%;
+
+}
+
+header {
+
+    background-color: white;
+
+}
+
+footer {
+
+    background-color: white;
+
+}
